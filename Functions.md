@@ -14,3 +14,12 @@ Example:
 var text = input();
 println($"input was: {text}");
 ```
+
+#### sleep(int milliseconds)
+Sleeps the script thread for the specified amount of milliseconds.
+
+Example:
+```eilang
+# sleep for 2 seconds
+sleep(2000);
+```
