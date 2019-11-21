@@ -4,8 +4,15 @@
 * [[proc|Process-module]]
 * [[io|IO-module]]
 
+#### Classes
+* [[FileHandle|FileHandle-class]]
+* [[FunctionPointer|FunctionPointer-class]]
+* [[List|List-class]]
+* [[String|String-class]]
+* [[Disposable|Disposable-class]]
+
 #### Functions
-* [println](url)
+* [[ println | Functions]]
 * [input](url)
 * [sleep](url)
 * [assert](url)
