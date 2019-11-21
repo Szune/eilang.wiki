@@ -16,4 +16,4 @@
 * [[ input | Functions#input ]]
 * [[ sleep | Functions#sleepint-milliseconds ]]
 * [[ assert | Functions#assertbool-assert-string-message ]]
-* [eval]
+* [[ eval | Functions#evalstring-code ]]
