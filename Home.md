@@ -14,6 +14,6 @@
 #### Functions
 * [[ println | Functions#printlnany-message]]
 * [[ input | Functions#input]]
-* [[ sleep | Functions#sleepint-milliseconds]
+* [[ sleep | Functions#sleepint-milliseconds]]
 * [assert]
 * [eval]
