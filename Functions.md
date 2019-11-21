@@ -23,3 +23,15 @@ Example:
 # sleep for 2 seconds
 sleep(2000);
 ```
+
+#### assert(bool assert, [string message])
+Asserts that the value passed to the parameter 'assert' is true, with an optional message if specified.
+
+Example:
+```eilang
+# assert with a message
+assert(1 == 1, "1 is expected to be 1");
+
+# assert with the standard message
+assert(true != false);
+```
