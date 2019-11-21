@@ -13,7 +13,7 @@ use (var f = io::open_file('file_test.txt', false)) {
 ```
 
 #### instance.writeln(string line)
-Writes a line to the file pointed at by the `FileHandle`.
+Writes a line to the file pointed to by the `FileHandle`.
 
 Example:
 ```eilang
