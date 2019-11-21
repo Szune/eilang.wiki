@@ -1,19 +1,19 @@
 #### Modules
-* [[env|Environment-module]]
-* [[http|Http-module]]
-* [[proc|Process-module]]
-* [[io|IO-module]]
+* [[ env | Environment-module ]]
+* [[ http | Http-module ]]
+* [[ proc | Process-module ]]
+* [[ io | IO-module ]]
 
 #### Classes
-* [[FileHandle|FileHandle-class]]
-* [[FunctionPointer|FunctionPointer-class]]
-* [[List|List-class]]
-* [[String|String-class]]
-* [[Disposable|Disposable-class]]
+* [[ FileHandle | FileHandle-class ]]
+* [[ FunctionPointer | FunctionPointer-class ]]
+* [[ List | List-class ]]
+* [[ String| String-class ]]
+* [[ Disposable | Disposable-class ]]
 
 #### Functions
-* [[ println | Functions#printlnany-message]]
-* [[ input | Functions#input]]
-* [[ sleep | Functions#sleepint-milliseconds]]
-* [assert]
+* [[ println | Functions#printlnany-message ]]
+* [[ input | Functions#input ]]
+* [[ sleep | Functions#sleepint-milliseconds ]]
+* [[ assert | Functions#assertbool-assert-string-message ]]
 * [eval]
