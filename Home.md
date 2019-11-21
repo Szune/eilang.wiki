@@ -1,8 +1,8 @@
 #### Modules
 * [[env|Environment-module]]
 * [[http|Http-module]]
-* [proc](url)
-* [io](url)
+* [[proc|Process-module]]
+* [[io|IO-module]]
 
 #### Functions
 * [println](url)
