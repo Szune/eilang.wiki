@@ -12,8 +12,8 @@
 * [[Disposable|Disposable-class]]
 
 #### Functions
-* [[ println | Functions]]
-* [input](url)
-* [sleep](url)
-* [assert](url)
-* [eval](url)
+* [[ println | Functions#printlnany-message]]
+* [[ input | Functions#input]]
+* [[ sleep | Functions#sleepint-milliseconds]
+* [assert]
+* [eval]
