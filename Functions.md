@@ -35,3 +35,12 @@ assert(1 == 1, "1 is expected to be 1");
 # assert with the standard message
 assert(true != false);
 ```
+
+#### eval(string code)
+Runs the specified code in a new script interpreter and returns the result.
+
+Example:
+```eilang
+var message = eval("ret 'hello';");
+println(message); # prints hello
+```
