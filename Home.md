@@ -1,7 +1,7 @@
 #### Modules
 * [[env|Environment-module]]
+* [[http|Http-module]]
 * [proc](url)
-* [http](url)
 * [io](url)
 
 #### Functions
