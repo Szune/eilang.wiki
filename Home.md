@@ -19,3 +19,5 @@
 * [[ sleep | Functions#sleepint-milliseconds ]]
 * [[ assert | Functions#assertbool-assert-string-message ]]
 * [[ eval | Functions#evalstring-code ]]
+* [[ exit | Functions ]]
+* [[ type | Functions ]]
