@@ -46,7 +46,7 @@ Example:
 # prefer using 'use'
 use (var f1 = io::open_file('file_test.txt', false)) {
     f1.writeln("hello line!");
-}
+} # file is closed here
 
 # if absolutely necessary, use close:
 var f2 = io::open_file('file_test.txt', false);
