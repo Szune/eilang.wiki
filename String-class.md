@@ -1,4 +1,12 @@
 # typ String
+**Table of contents**
+1. [instance.len()](#instancelen)
+1. [instance.at(int index)](#instanceatint-index)
+1. [instance.view(int start, int end)](#instanceviewint-start-int-end)
+1. [instance.index_of(string find, int start_index)](#instanceindex_ofstring-find-int-start_index)
+1. [instance.replace(string to_replace, string replace_with)](#instancereplacestring-to_replace-string-replace_with)
+1. [instance.split(string separator)](#instancesplitstring-separator)
+1. [instance.int()](#instanceint)
 ## Functions
 #### instance.len()
 Returns the amount of characters in the string.
