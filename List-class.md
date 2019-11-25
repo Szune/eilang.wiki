@@ -11,14 +11,24 @@ list.add(10);
 println(list.len()); # prints 1
 ```
 
-#### instance.add()
-Adds an item at the end of the list.
+#### instance.add(instance item)
+Adds the item at the end of the list.
 
 Example:
 ```eilang
 var list = [];
 list.add('hello');
 println(list[0]); # prints 'hello'
+```
+
+#### instance.insert(int index, instance item)
+Inserts the item at the specified index.
+
+Example:
+```eilang
+var list = [1,2,3];
+list.insert(2, 4);
+println(list); # prints [1, 2, 4, 3]
 ```
 
 #### instance.remove(instance item)
@@ -41,3 +51,12 @@ list.remove_at(2);
 println(list); # prints [1, 2]
 ```
 
+#### instance.clear()
+Clears the list.
+
+Example:
+```eilang
+var list = [1,2,3];
+list.clear();
+println(list.len()); # prints 0
+```
