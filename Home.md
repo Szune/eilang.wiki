@@ -12,6 +12,7 @@
 * [[ List | List-class ]]
 * [[ String| String-class ]]
 * [[ Disposable | Disposable-class ]]
+* [[ TypeInfo | TypeInfo-class ]]
 
 #### Functions
 * [[ println | Functions#printlnany-message ]]
