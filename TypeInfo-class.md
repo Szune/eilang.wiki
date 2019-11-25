@@ -10,7 +10,9 @@ typ test {
   fun b() { }
 } 
 
-println(type(*test()).name); # prints 'test'
+var inst = *test();
+var ty = type(inst);
+println(ty.name); # prints 'test'
 ```
 
 #### instance.module
@@ -23,7 +25,9 @@ typ test {
   fun b() { }
 } 
 
-println(type(*test()).module); # prints '.global' (the global module)
+var inst = *test();
+var ty = type(inst);
+println(ty.module); # prints '.global' (the global module)
 ```
 
 #### instance.full_name
@@ -36,7 +40,9 @@ typ test {
   fun b() { }
 } 
 
-println(type(*test()).full_name); # prints '.global::test'
+var inst = *test();
+var ty = type(inst);
+println(ty.full_name); # prints '.global::test'
 ```
 
 #### instance.variables
@@ -50,7 +56,9 @@ typ test {
   fun b() { }
 } 
 
-println(type(*test()).variables); # prints '[a]' (a list containing the one variable)
+var inst = *test();
+var ty = type(inst);
+println(ty.variables); # prints '[a]' (a list containing the one variable)
 ```
 
 #### instance.functions
@@ -63,5 +71,7 @@ typ test {
   fun b() { }
 } 
 
-println(type(*test()).functions); # prints '[b]' (a list containing the one function)
+var inst = *test();
+var ty = type(inst);
+println(ty.functions); # prints '[b]' (a list containing the one function)
 ```
