@@ -1,0 +1,43 @@
+# typ List
+## Functions
+#### instance.len()
+Returns the amount of items currently in the list.
+
+Example:
+```eilang
+var list = [];
+println(list.len()); # prints 0
+list.add(10);
+println(list.len()); # prints 1
+```
+
+#### instance.add()
+Adds an item at the end of the list.
+
+Example:
+```eilang
+var list = [];
+list.add('hello');
+println(list[0]); # prints 'hello'
+```
+
+#### instance.remove(instance item)
+Removes the specified item from the list.
+
+Example:
+```eilang
+var list = [1,2,3];
+list.remove(2);
+println(list); # prints [1, 3]
+```
+
+#### instance.remove_at(int index)
+Removes the item at the specified index from the list.
+
+Example:
+```eilang
+var list = [1,2,3];
+list.remove_at(2);
+println(list); # prints [1, 2]
+```
+
