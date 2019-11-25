@@ -57,3 +57,14 @@ var split = str.split(" ");
 println(split); # prints '[hello, world]'
 println(split[0]); # prints 'hello'
 ```
+
+#### instance.int()
+Tries to parse and return the string as an integer.
+
+Example:
+```eilang
+var str = "1";
+var num = str.int();
+var list = [1,2];
+println(list[num]); # prints 2
+```
