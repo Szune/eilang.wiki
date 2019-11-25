@@ -1,4 +1,10 @@
 # typ TypeInfo
+**Table of contents**
+1. [instance.name](#instancename)
+1. [instance.module](#instancemodule)
+1. [instance.full_name](#instancefull_name)
+1. [instance.variables](#instancevariables)
+1. [instance.functions](#instancefunctions)
 ## Variables
 #### instance.name
 Returns the name of the class that the TypeInfo points to.
