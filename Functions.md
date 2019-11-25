@@ -44,3 +44,18 @@ Example:
 var message = eval("ret 'hello';");
 println(message); # prints hello
 ```
+
+#### exit([string message | int exit_code ])
+Exits the script with either a specific message or exit code, or without a message.
+
+Example:
+```eilang
+# exit with an exit code
+exit(-1);
+
+# exit with a message
+exit("warning: something happened");
+
+# exit without a message or exit code
+exit();
+```
