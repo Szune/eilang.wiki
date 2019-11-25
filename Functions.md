@@ -59,3 +59,24 @@ exit("warning: something happened");
 # exit without a message or exit code
 exit();
 ```
+
+#### type(instance object)
+Returns a [[ TypeInfo | TypeInfo-class ]] containing information about the class of the instance.
+
+Example:
+```eilang
+typ test {
+  fun add() {
+    ret 1385 + 897345;
+  }
+}
+var instance = *test();
+var test_type = type(instance);
+println(test_type.name);
+println(test_type.functions);
+
+var typeinfo_type = type(test_type);
+println(typeinfo_type.name);
+println(typeinfo_type.variables);
+```
+
