@@ -21,4 +21,4 @@
 * [[ assert | Functions#assertbool-assert-string-message ]]
 * [[ eval | Functions#evalstring-code ]]
 * [[ exit | Functions#exitstring-message--int-exit_code- ]]
-* [[ type | Functions ]]
+* [[ type | Functions#typeinstance-object ]]
