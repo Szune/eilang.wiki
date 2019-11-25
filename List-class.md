@@ -1,4 +1,11 @@
 # typ List
+**Table of contents**
+1. [instance.len()](#instancelen)
+1. [instance.add(instance item)](#instanceaddinstance-item)
+1. [instance.insert(int index, instance item)](#instanceinsertint-index-instance-item)
+1. [instance.remove(instance item)](#instanceremoveinstance-item)
+1. [instance.remove_at(int index)](#instanceremove_atint-index)
+1. [instance.clear()](#instanceclear)
 ## Functions
 #### instance.len()
 Returns the amount of items currently in the list.
