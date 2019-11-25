@@ -23,3 +23,17 @@ use (var f = io::open_file('file_test.txt', false)) {
     f.writeln("hello line!");
 }
 ```
+
+#### instance.clear()
+Removes all the contents of the file.
+
+Example:
+```eilang
+# open 'file_test.txt' for writing
+use (var f = io::open_file('file_test.txt', false)) {
+    # make sure the only thing that exists in the file is what we write to it
+    f.clear();
+    # write 1 line
+    f.writeln("hello line!");
+}
+```
