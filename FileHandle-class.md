@@ -1,4 +1,12 @@
 # typ FileHandle
+**Table of contents**
+1. [instance.readln()](#instancereadln)
+1. [instance.read()](#instanceread)
+1. [instance.is_eof()](#instanceis_eof)
+1. [instance.writeln(string line)](#instancewritelnstring-line)
+1. [instance.write(string text)](#instancewritestring-text)
+1. [instance.clear()](#instanceclear)
+1. [instance.close()](#instanceclose)
 ## Functions
 #### instance.readln()
 Reads a line and returns it as a string.
