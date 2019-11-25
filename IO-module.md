@@ -1,4 +1,12 @@
 # modu io
+**Table of contents**
+1. [io::open_file(string fileName, [bool append])](#ioopen_filestring-filename-bool-append)
+1. [io::get_drives()](#ioget_drives)
+1. [io::is_file(string fileName)](#iois_filestring-filename)
+1. [io::is_dir(string directory)](#iois_dirstring-directory)
+1. [io::get_items(string directory)](#ioget_itemsstring-directory)
+1. [io::get_dirs(string directory)](#ioget_dirsstring-directory)
+1. [io::get_files(string directory)](#ioget_filesstring-directory)
 ## Functions
 #### io::open_file(string fileName, [bool append])
 Opens the specified file for reading text and returns a [[ FileHandle | FileHandle-class ]] to that file.
