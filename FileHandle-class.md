@@ -37,3 +37,19 @@ use (var f = io::open_file('file_test.txt', false)) {
     f.writeln("hello line!");
 }
 ```
+
+#### instance.close()
+Closes the file handle. Prefer the 'use' syntax sugar.
+
+Example:
+```eilang
+# prefer using 'use'
+use (var f1 = io::open_file('file_test.txt', false)) {
+    f1.writeln("hello line!");
+}
+
+# if absolutely necessary, use close:
+var f2 = io::open_file('file_test.txt', false);
+# do things
+f2.close();
+```
