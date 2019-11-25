@@ -12,6 +12,17 @@ use (var f = io::open_file('file_test.txt', false)) {
 }
 ```
 
+#### instance.read()
+Reads a character and returns it as a string.
+
+Example:
+```eilang
+use (var f = io::open_file('file_test.txt', false)) {
+    # read 1 character and print it
+    println(f.read());
+}
+```
+
 #### instance.is_eof()
 Returns whether the file handle is at the end of the file.
 
@@ -33,7 +44,7 @@ fun read_to_end(fileName) {
 ```
 
 #### instance.writeln(string line)
-Writes a line to the file pointed to by the `FileHandle`.
+Writes the specified line to the file pointed to by the `FileHandle` and appends a newline.
 
 Example:
 ```eilang
@@ -42,6 +53,23 @@ use (var f = io::open_file('file_test.txt', false)) {
     # write 1 line
     f.writeln("hello line!");
 }
+```
+
+#### instance.write(string text)
+Writes the specified text to the file pointed to by the `FileHandle`.
+
+Example:
+```eilang
+# open 'file_test.txt' for writing
+use (var f = io::open_file('file_test.txt', false)) {
+    # write some text
+    f.write("1");
+    f.writeln("2");
+    f.write("3");
+}
+# wrote:
+# 12
+# 3
 ```
 
 #### instance.clear()
