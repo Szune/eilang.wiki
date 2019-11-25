@@ -12,6 +12,26 @@ use (var f = io::open_file('file_test.txt', false)) {
 }
 ```
 
+#### instance.is_eof()
+Returns whether the file handle is at the end of the file.
+
+Example:
+```eilang
+fun read_to_end(fileName) {
+  var full = "";
+  use (var f = io::open_file(fileName)) {
+    if(!f.is_eof()) {
+      full += f.readln();
+    }
+    while(!f.is_eof()) {
+      var read = f.readln();
+      full += '\n' + read;
+    }
+  }
+  ret full;
+}
+```
+
 #### instance.writeln(string line)
 Writes a line to the file pointed to by the `FileHandle`.
 
