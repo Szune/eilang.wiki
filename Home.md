@@ -5,11 +5,14 @@
 * [[ http | Http-module ]]
 * [[ proc | Process-module ]]
 * [[ io | IO-module ]]
+* [[ dir | Directory-module ]]
+* [[ file | File-module ]]
 
 #### Classes
 * [[ FileHandle | FileHandle-class ]]
 * [[ FunctionPointer | FunctionPointer-class ]]
 * [[ List | List-class ]]
+* [[ Map | Map-class ]]
 * [[ String| String-class ]]
 * [[ Disposable | Disposable-class ]]
 * [[ TypeInfo | TypeInfo-class ]]
