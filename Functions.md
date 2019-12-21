@@ -1,5 +1,13 @@
-#### println(any message)
+#### print(any message)
 Prints the value passed in as the message argument.
+
+Example:
+```eilang
+println('hello world');
+```
+
+#### println(any message)
+Prints the value passed in as the message argument and appends a newline.
 
 Example:
 ```eilang
