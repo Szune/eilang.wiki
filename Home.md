@@ -4,6 +4,7 @@
 * [[ env | Environment-module ]]
 * [[ http | Http-module ]]
 * [[ proc | Process-module ]]
+* [[ interop | Interop-module ]]
 * [[ io | IO-module ]]
 * [[ dir | Directory-module ]]
 * [[ file | File-module ]]
@@ -18,6 +19,7 @@
 * [[ TypeInfo | TypeInfo-class ]]
 
 #### Functions
+* [[ print | Functions#printany-message ]]
 * [[ println | Functions#printlnany-message ]]
 * [[ input | Functions#input ]]
 * [[ sleep | Functions#sleepint-milliseconds ]]
