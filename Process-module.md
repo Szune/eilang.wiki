@@ -11,3 +11,27 @@ proc::start("explorer", "C:\\");
 # start firefox
 proc::start("C:\\Program Files\\Mozilla Firefox\\firefox.exe");
 ```
+
+#### proc::kill(string processName)
+Kills the specified process and returns immediately.
+
+Example:
+```eilang
+proc::kill("explorer");
+```
+
+#### proc::kill_wait(string processName)
+Kills the specified process and waits for it to exit before returning.
+
+Example:
+```eilang
+proc::kill_wait("explorer");
+```
+
+#### proc::get(string processName)
+Returns a list of found processes, each being a map with keys 'id', 'name' and 'hwnd'.
+
+Example:
+```eilang
+var first_notepad = proc::get("notepad")[0]['hwnd'];
+```
