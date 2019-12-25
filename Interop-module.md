@@ -71,7 +71,8 @@ struct SYSTEMTIME {
 	wSecond,
 	wMilliseconds
 	: int(2)
-# the number above specifies how many bytes to allocate per field, the type is what the bytes will be converted to
+# the number above specifies how many bytes to allocate per field,
+# the type is what the bytes will be converted to
 }
 
 # allocate the struct
