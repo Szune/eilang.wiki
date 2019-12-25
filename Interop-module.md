@@ -62,7 +62,7 @@ interop::free_lib(kernel32_handle);
 Example:
 ```eilang
 struct SYSTEMTIME {
-	wYear: int(2), # can be set individually or if they're all the same, only on the last element
+	wYear: int(2), # can be set individually or if they're all of the same size and type, only on the last element
 	wMonth,
 	wDayOfWeek,
 	wDay,
@@ -70,7 +70,8 @@ struct SYSTEMTIME {
 	wMinute,
 	wSecond,
 	wMilliseconds
-	: int(2) # actually short, convert to int
+	: int(2)
+# the number above specifies how many bytes to allocate per field, the type is what the bytes will be converted to
 }
 
 # allocate the struct
