@@ -2,9 +2,9 @@
 **Table of contents**
 1. [interop::call_func(string libPath, string func_name, type returnType, ... arguments)](#1-interopcall_funcstring-libpath-string-func_name-type-returntype--arguments)
 1. [interop::load_lib(string libPath)](#2-interopload_libstring-libpath)
-1. [interop::free_lib(ptr handle)](#3-interopfree_libptr-handle)
-1. [interop::get_export(ptr libraryHandle, string name)](#4-interopget_exportptr-libraryhandle-string-name)
-1. [interop::invoke_func(ptr functionHandle, type returnType, ... arguments)](#5-interopinvoke_funcptr-functionhandle-type-returntype--arguments)
+1. [interop::get_export(ptr libraryHandle, string name)](#3-interopget_exportptr-libraryhandle-string-name)
+1. [interop::invoke_func(ptr functionHandle, type returnType, ... arguments)](#4-interopinvoke_funcptr-functionhandle-type-returntype--arguments)
+1. [interop::free_lib(ptr handle)](#5-interopfree_libptr-handle)
 ## Functions
 #### 1. interop::call_func(string libPath, string func_name, type returnType, ... arguments)
 Loads the library, gets the exported function and calls it with the specified arguments.
@@ -26,17 +26,7 @@ Example:
 var kernel32_handle = interop::load_lib("Kernel32.dll");
 ```
 
-#### 3. interop::free_lib(ptr handle)
-Frees the library.
-
-Example:
-```eilang
-# win 32 example
-var kernel32_handle = interop::load_lib("Kernel32.dll");
-interop::free_lib(kernel32_handle);
-```
-
-#### 4. interop::get_export(ptr libraryHandle, string name)
+#### 3. interop::get_export(ptr libraryHandle, string name)
 Returns a handle to an exported function in a library.
 
 Example:
@@ -46,7 +36,7 @@ var kernel32_handle = interop::load_lib("Kernel32.dll");
 var getTickCount = interop::get_export(kernel32_handle, "GetTickCount64");
 ```
 
-#### 5. interop::invoke_func(ptr functionHandle, type returnType, ... arguments)
+#### 4. interop::invoke_func(ptr functionHandle, type returnType, ... arguments)
 Calls the function with the specified arguments.
 
 Example:
@@ -55,4 +45,14 @@ Example:
 var kernel32_handle = interop::load_lib("Kernel32.dll");
 var getTickCount = interop::get_export(kernel32_handle, "GetTickCount64");
 var tickResult = interop::invoke_func(getTickCount, typeof(long));
+```
+
+#### 5. interop::free_lib(ptr handle)
+Frees the library.
+
+Example:
+```eilang
+# win 32 example
+var kernel32_handle = interop::load_lib("Kernel32.dll");
+interop::free_lib(kernel32_handle);
 ```
