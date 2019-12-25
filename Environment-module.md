@@ -23,5 +23,5 @@ Returns the current working directory as a string.
 
 Example:
 ```eilang
-println(env::get_bin_dir());
+println(env::get_current_dir());
 ```
