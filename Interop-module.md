@@ -5,6 +5,7 @@
 1. [interop::get_export(ptr libraryHandle, string name)](#3-interopget_exportptr-libraryhandle-string-name)
 1. [interop::invoke_func(ptr functionHandle, type returnType, ... arguments)](#4-interopinvoke_funcptr-functionhandle-type-returntype--arguments)
 1. [interop::free_lib(ptr handle)](#5-interopfree_libptr-handle)
+1. [Defining a struct for interop](#defining-a-struct-for-interop)
 ## Functions
 #### 1. interop::call_func(string libPath, string func_name, type returnType, ... arguments)
 Loads the library, gets the exported function and calls it with the specified arguments.
@@ -55,4 +56,27 @@ Example:
 # win 32 example
 var kernel32_handle = interop::load_lib("Kernel32.dll");
 interop::free_lib(kernel32_handle);
+```
+
+## Defining a struct for interop
+Example:
+```eilang
+struct SYSTEMTIME {
+	wYear: int(2), # can be set individually or if they're all the same, only on the last element
+	wMonth,
+	wDayOfWeek,
+	wDay,
+	wHour,
+	wMinute,
+	wSecond,
+	wMilliseconds
+	: int(2) # actually short, convert to int
+}
+
+# allocate the struct
+var date = *SYSTEMTIME{};
+# call a native function that populates the struct
+interop::call_func("Kernel32.dll", "GetSystemTime", typeof(int), date);
+# print the date
+println($'The date is {date.wYear}-{date.wMonth}-{date.wDay} {date.wHour}:{date.wMinute}:{date.wSecond}');
 ```
