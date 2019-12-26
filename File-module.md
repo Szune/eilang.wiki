@@ -28,15 +28,6 @@ Example:
 file::make("file_test.txt");
 ```
 
-#### 3. file::make(string fileName)
-Creates the specified file.
-
-Example:
-```eilang
-# create 'file_test.txt'
-file::make("file_test.txt");
-```
-
 #### 3. file::move(string source, string destination)
 Moves the file from the source location to the destination location.
 
