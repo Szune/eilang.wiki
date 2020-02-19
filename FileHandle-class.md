@@ -39,10 +39,10 @@ Example:
 fun read_to_end(fileName) {
   var full = "";
   use (var f = io::open_file(fileName)) {
-    if(!f.is_eof()) {
+    if !f.is_eof() {
       full += f.readln();
     }
-    while(!f.is_eof()) {
+    while !f.is_eof() {
       var read = f.readln();
       full += '\n' + read;
     }
